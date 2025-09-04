@@ -1,0 +1,131 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: Comic Sans MS, cursive, sans-serif;
+    user-select: none;
+}
+
+button {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.7;
+}
+
+.container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 90vw;
+    height: 40vw;
+    gap: 1vw;
+    border: 0.4vw solid black;
+    border-radius: 1.5vw;
+}
+
+.timezone-elements {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2vw;
+    width: fit-content;
+    height: fit-content;
+}
+
+.timezone {
+    font-size: 2.3vw;
+    opacity: 0.7;
+}
+
+.edit-btn {
+    font-size: 3vw;
+    border-radius: 10vw;
+}
+
+.time {
+    font-size: 5vw;
+}
+
+.date {
+    font-size: 3vw;
+}
+
+#modal-1 {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 99;
+}
+
+#modal-1.is-open {
+    display: block;
+}
+
+.modal-1-overlay {
+    background-color: rgba(0, 0, 0, 0.5);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 98;
+} 
+
+.modal-container {
+    position: absolute;
+    top: 26%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 2vw;
+    width: 45vw;
+    height: 9vw;
+    border: 0.3vw solid black;
+    border-radius: 0.7vw;
+    background-color: white;
+    z-index: 99;
+}
+
+#modal-1-title {
+    display: block;
+    float: left;
+    width: fit-content;
+    font-size: 3vw;
+    margin-bottom: 1vw;    
+}
+
+#timezone-dropdown {
+    width: 30vw;
+    height: 4vw;
+}
+
+#timezone-dropdown * {
+    font-size: 2vw;
+}
+
+#timezone-dropdown:nth-child(1) {
+    font-size: 2vw;
+}
+
+.apply {
+    margin-left: 1vw;
+    font-size: 2.3vw;
+    font-weight: bold;
+}
+
+.close-modal {
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 0.8vw 1.5vw;
+}
